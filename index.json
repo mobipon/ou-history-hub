@@ -1,6 +1,23 @@
 {
- "count": 207,
+ "count": 208,
  "posts": [
+  {
+   "slug": "jd-roberts-oklahoma-guard-1951-1953-outland-trophy-saints-head-coach",
+   "category": "after-football",
+   "title": "J.D. Roberts: Outland Winner at OU, Then Saints Head Coach",
+   "question": "Which Oklahoma Outland Trophy winner later became head coach of the New Orleans Saints?",
+   "answer": "J.D. Roberts, a guard who lettered for Oklahoma from 1951 to 1953, won the 1953 Outland Trophy and later served as New Orleans Saints head coach from November 1970 into 1973. He is also credited with drafting Archie Manning second overall in 1971.",
+   "summary": "J.D. Roberts won the 1953 Outland Trophy as an Oklahoma guard, then coached the New Orleans Saints and drafted quarterback Archie Manning in 1971.",
+   "year": 1953,
+   "people": [
+    "J.D. Roberts",
+    "Bud Wilkinson",
+    "Archie Manning"
+   ],
+   "publish_at": "2026-12-01T16:15:00-06:00",
+   "updated_at": "2026-12-01T16:15:00-06:00",
+   "hash": "55f71495b3f88c8d"
+  },
   {
    "slug": "ryan-broyles-4586-career-receiving-yards-oklahoma-record",
    "category": "records",
@@ -3182,8 +3199,8 @@
     "Baker Mayfield"
    ],
    "publish_at": "2026-11-12T13:20:00-06:00",
-   "updated_at": "2026-11-12T13:20:00-06:00",
-   "hash": "bb69740690cfdce1"
+   "updated_at": "2026-12-01T16:25:00-06:00",
+   "hash": "da2b78bca3ffbc28"
   },
   {
    "slug": "spencer-tillman-ou-running-back-cbs-fox-broadcaster",

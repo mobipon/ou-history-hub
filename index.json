@@ -1,6 +1,21 @@
 {
- "count": 222,
+ "count": 223,
  "posts": [
+  {
+   "slug": "jack-jacobs-oklahoma-quarterback-1938-1941-winnipeg-blue-bombers-canadian-hall-of-fame",
+   "category": "after-football",
+   "title": "Jack Jacobs: Sooner Passer Who Became a Canadian Football Hall of Famer",
+   "question": "Which former Oklahoma quarterback is in the Canadian Football Hall of Fame?",
+   "answer": "Jack Jacobs, a Creek quarterback from Oklahoma who played for the Sooners from 1938 to 1941, starred for the Winnipeg Blue Bombers from 1950 to 1954. He was a charter member of the Canadian Football Hall of Fame in 1963.",
+   "summary": "Jack Jacobs played at Oklahoma from 1938 to 1941, spent years in the NFL, then starred for Winnipeg and joined the Canadian Football Hall of Fame in 1963.",
+   "year": 1941,
+   "people": [
+    "Jack Jacobs"
+   ],
+   "publish_at": "2026-12-04T16:15:00-06:00",
+   "updated_at": "2026-12-04T16:15:00-06:00",
+   "hash": "7e567860b418cd5c"
+  },
   {
    "slug": "kenneth-murray-28-tackles-army-2018-oklahoma-school-record",
    "category": "records",

@@ -1,6 +1,22 @@
 {
- "count": 227,
+ "count": 228,
  "posts": [
+  {
+   "slug": "jack-mitchell-oklahoma-quarterback-1946-1948-kansas-head-coach-bluebonnet-bowl",
+   "category": "after-football",
+   "title": "Jack Mitchell: Sooner QB Turned Kansas Head Coach",
+   "question": "Which Oklahoma quarterback from the 1940s later became head coach at Kansas?",
+   "answer": "Jack Mitchell, a quarterback for Bud Wilkinson's Sooners from 1946 to 1948 and an All-American in 1948, became a head coach at Wichita, Arkansas and Kansas. His 1961 Kansas team beat Rice in the Bluebonnet Bowl.",
+   "summary": "Jack Mitchell quarterbacked Oklahoma from 1946 to 1948, then coached Wichita, Arkansas and Kansas, winning the 1961 Bluebonnet Bowl and later publishing a newspaper.",
+   "year": 1961,
+   "people": [
+    "Jack Mitchell",
+    "Bud Wilkinson"
+   ],
+   "publish_at": "2026-12-05T16:25:00-06:00",
+   "updated_at": "2026-12-05T16:25:00-06:00",
+   "hash": "1e05bd525cf63c33"
+  },
   {
    "slug": "sam-bradford-4720-yards-2008-oklahoma-single-season-passing-record",
    "category": "records",

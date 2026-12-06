@@ -1,6 +1,21 @@
 {
- "count": 231,
+ "count": 232,
  "posts": [
+  {
+   "slug": "steve-owens-55-carries-oklahoma-state-1969-oklahoma-single-game-record",
+   "category": "records",
+   "title": "Steve Owens' 55-Carry Game Against Oklahoma State",
+   "question": "How many times did Steve Owens carry the ball against Oklahoma State in 1969?",
+   "answer": "Steve Owens carried 55 times for 261 yards and two touchdowns in Oklahoma's 28-27 win at Oklahoma State on November 29, 1969. SI described the workload as an NCAA record at the time, and it remains Oklahoma's single-game high.",
+   "summary": "Steve Owens carried 55 times for 261 yards in Oklahoma's 28-27 Bedlam win in 1969, an NCAA record then and still the Sooners' single-game carries mark.",
+   "year": 1969,
+   "people": [
+    "Steve Owens"
+   ],
+   "publish_at": "2026-12-06T13:20:00-06:00",
+   "updated_at": "2026-12-06T13:20:00-06:00",
+   "hash": "7ddec84940444f05"
+  },
   {
    "slug": "rick-bryan-1983-unanimous-all-american-oklahoma-defensive-tackle-365-tackles",
    "category": "legends",

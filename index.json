@@ -1,6 +1,21 @@
 {
- "count": 230,
+ "count": 231,
  "posts": [
+  {
+   "slug": "rick-bryan-1983-unanimous-all-american-oklahoma-defensive-tackle-365-tackles",
+   "category": "legends",
+   "title": "Rick Bryan: OU's 1983 Unanimous All-American Tackle",
+   "question": "Who holds Oklahoma's career tackles record for a defensive lineman?",
+   "answer": "Rick Bryan, a defensive tackle from Coweta, Oklahoma, made 365 tackles for the Sooners from 1980 to 1983, the most by an OU defensive lineman. He was a consensus All-American in 1982 and a unanimous pick in 1983.",
+   "summary": "Rick Bryan of Coweta made 365 tackles, the most by a Sooner lineman, and was a 1983 unanimous All-American before Atlanta took him ninth in 1984.",
+   "year": 1983,
+   "people": [
+    "Rick Bryan"
+   ],
+   "publish_at": "2026-12-06T10:30:00-06:00",
+   "updated_at": "2026-12-06T10:30:00-06:00",
+   "hash": "5efe2a325651efc1"
+  },
   {
    "slug": "oklahoma-62-missouri-21-december-6-2008-big-12-championship-bradford-384",
    "category": "moments",
@@ -3648,7 +3663,7 @@
    "category": "records",
    "title": "2008 Oklahoma Offense: 716 Points and Five Straight 60-Point Games",
    "question": "Which Oklahoma team scored the most points in a college football season?",
-   "answer": "The 2008 Sooners scored 716 points, then the NCAA Division I single-season record, and became the first team since Tulsa in 1919 to score 60 or more points in five straight games.",
+   "answer": "The 2008 Sooners scored 716 points, then the NCAA Division I single-season record (since topped by Florida State in 2013 and LSU in 2019), and became the first team since Tulsa in 1919 to score 60 or more points in five straight games.",
    "summary": "Oklahoma's 2008 offense scored 716 points and hit 60 in five straight games, led by Heisman winner Sam Bradford. Here's the record-setting run, game by game.",
    "year": 2008,
    "people": [
@@ -3657,8 +3672,8 @@
     "Chris Brown"
    ],
    "publish_at": "2026-11-12T11:40:00-06:00",
-   "updated_at": "2026-11-12T11:40:00-06:00",
-   "hash": "7941420bd7e1ee43"
+   "updated_at": "2026-12-06T10:35:00-06:00",
+   "hash": "61007f44b74a7f45"
   },
   {
    "slug": "sam-bradford-2008-heisman-trophy-oklahoma-50-touchdowns",

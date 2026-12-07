@@ -1,6 +1,26 @@
 {
- "count": 234,
+ "count": 235,
  "posts": [
+  {
+   "slug": "1976-orange-bowl-oklahoma-beats-michigan-1975-national-title",
+   "category": "moments",
+   "title": "1976 Orange Bowl: Oklahoma Tops Michigan 14-6 for the Title",
+   "question": "Did Oklahoma win the national championship in the 1976 Orange Bowl?",
+   "answer": "Oklahoma beat Michigan 14-6 in the Orange Bowl on January 1, 1976. With top-ranked Ohio State losing the Rose Bowl, the Sooners were voted 1975 national champions, Barry Switzer's second straight title.",
+   "summary": "Oklahoma beat Michigan 14-6 in the Jan. 1, 1976 Orange Bowl, then claimed the 1975 national title after Ohio State lost the Rose Bowl to UCLA.",
+   "year": 1976,
+   "people": [
+    "Barry Switzer",
+    "Steve Davis",
+    "Billy Brooks",
+    "Tinker Owens",
+    "Lee Roy Selmon",
+    "Joe Washington"
+   ],
+   "publish_at": "2026-12-07T07:10:36-06:00",
+   "updated_at": "2026-12-07T07:10:36-06:00",
+   "hash": "77b5d173195cb9f7"
+  },
   {
    "slug": "oklahoma-33-oklahoma-state-24-december-7-2013-bedlam-bell-saunders-last-minute",
    "category": "moments",

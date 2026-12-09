@@ -1,6 +1,23 @@
 {
- "count": 243,
+ "count": 244,
  "posts": [
+  {
+   "slug": "oklahoma-35-lsu-0-1950-sugar-bowl-leon-heath-86-yard-run",
+   "category": "moments",
+   "title": "Oklahoma 35, LSU 0: Leon Heath and the 1950 Sugar Bowl",
+   "question": "What was the score of the 1950 Sugar Bowl between Oklahoma and LSU?",
+   "answer": "Oklahoma beat LSU 35-0 in the Sugar Bowl on Jan. 2, 1950, at Tulane Stadium in New Orleans. Fullback Leon Heath was the game's most valuable player, highlighted by an 86-yard touchdown run.",
+   "summary": "Oklahoma closed its 11-0 season with a 35-0 Sugar Bowl rout of LSU on Jan. 2, 1950, as fullback Leon Heath broke an 86-yard touchdown run.",
+   "year": 1950,
+   "people": [
+    "Leon Heath",
+    "Bud Wilkinson",
+    "Darrell Royal"
+   ],
+   "publish_at": "2026-12-08T19:12:00-06:00",
+   "updated_at": "2026-12-08T19:12:00-06:00",
+   "hash": "e0f9d604c68b451d"
+  },
   {
    "slug": "tom-catlin-oklahoma-linebacker-1950-title-seahawks-defensive-coordinator",
    "category": "after-football",
@@ -2112,8 +2129,8 @@
     "Merrill Green"
    ],
    "publish_at": "2026-11-14T13:25:00-06:00",
-   "updated_at": "2026-11-14T13:25:00-06:00",
-   "hash": "2506c1955ec2f16c"
+   "updated_at": "2026-12-08T19:14:00-06:00",
+   "hash": "078262ca2fcb71f9"
   },
   {
    "slug": "rod-shoate-1974-unanimous-all-american-oklahoma-linebacker",

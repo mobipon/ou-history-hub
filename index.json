@@ -1,6 +1,24 @@
 {
- "count": 250,
+ "count": 251,
  "posts": [
+  {
+   "slug": "john-roush-1974-consensus-all-american-oklahoma-guard-academic",
+   "category": "legends",
+   "title": "John Roush: 1974 Consensus All-American Guard at OU",
+   "question": "Which Oklahoma guard was a consensus All-American on the 1974 national champions?",
+   "answer": "John Roush, an offensive guard, was a consensus first-team All-American in 1974 for the 11-0 Sooners. He was also a two-time first-team All-Big Eight pick and a 1974 Academic All-American.",
+   "summary": "Meet John Roush, the Oklahoma guard who earned consensus All-America honors on Barry Switzer's 1974 national champions and Academic All-America status.",
+   "year": 1974,
+   "people": [
+    "John Roush",
+    "Barry Switzer",
+    "Joe Washington",
+    "Rod Shoate"
+   ],
+   "publish_at": "2026-12-10T10:30:00-06:00",
+   "updated_at": "2026-12-10T10:30:00-06:00",
+   "hash": "3cc40c722430a6fa"
+  },
   {
    "slug": "1968-orange-bowl-oklahoma-26-tennessee-24-warmack-fairbanks-first-season",
    "category": "moments",

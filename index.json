@@ -1,6 +1,24 @@
 {
- "count": 249,
+ "count": 250,
  "posts": [
+  {
+   "slug": "1968-orange-bowl-oklahoma-26-tennessee-24-warmack-fairbanks-first-season",
+   "category": "moments",
+   "title": "Oklahoma 26, Tennessee 24: The 1968 Orange Bowl Thriller",
+   "question": "What was the score of the 1968 Orange Bowl between Oklahoma and Tennessee?",
+   "answer": "Oklahoma beat Tennessee 26-24 in the Orange Bowl on January 1, 1968, in Miami. Quarterback Bob Warmack was the game's MVP, and a Tennessee field goal try from 43 yards sailed wide right with seven seconds left.",
+   "summary": "Oklahoma led Tennessee 19-0 at halftime of the 1968 Orange Bowl, then held on 26-24 when a 43-yard field goal missed wide right in the final seconds.",
+   "year": 1968,
+   "people": [
+    "Bob Warmack",
+    "Chuck Fairbanks",
+    "Steve Owens",
+    "Eddie Hinton"
+   ],
+   "publish_at": "2026-12-10T07:20:00-06:00",
+   "updated_at": "2026-12-10T07:20:00-06:00",
+   "hash": "fe543434ba48ef19"
+  },
   {
    "slug": "oklahoma-first-football-game-december-14-1895-harts",
    "category": "moments",

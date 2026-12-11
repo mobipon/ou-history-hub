@@ -1,6 +1,21 @@
 {
- "count": 253,
+ "count": 254,
  "posts": [
+  {
+   "slug": "oklahoma-wisconsin-1969-1970-series-2026-citrus-bowl",
+   "category": "moments",
+   "title": "Oklahoma vs. Wisconsin: Two Games in 1969 and 1970",
+   "question": "Has Oklahoma ever played Wisconsin in football before the 2026 Citrus Bowl?",
+   "answer": "Yes. Oklahoma beat Wisconsin 48-21 at Madison in 1969 and 21-7 at Norman in 1970, so the Sooners lead the series 2-0 going into the Citrus Bowl on January 2, 2027.",
+   "summary": "Oklahoma and Wisconsin met twice, in 1969 and 1970, and Oklahoma won both. Here is the series history before the 2026 Citrus Bowl in Orlando.",
+   "year": 2026,
+   "people": [
+    "Chuck Fairbanks"
+   ],
+   "publish_at": "2026-12-10T19:15:00-06:00",
+   "updated_at": "2026-12-10T19:15:00-06:00",
+   "hash": "d33c551cad8e7565"
+  },
   {
    "slug": "teddy-lehman-oklahoma-linebacker-2000-2003-butkus-bednarik-sooner-radio-analyst",
    "category": "after-football",
@@ -2951,8 +2966,8 @@
     "Tom Stidham"
    ],
    "publish_at": "2026-11-12T17:01:41-06:00",
-   "updated_at": "2026-11-12T17:01:41-06:00",
-   "hash": "bdfd481d5f1723ce"
+   "updated_at": "2026-12-10T19:20:00-06:00",
+   "hash": "cc58591b50876683"
   },
   {
    "slug": "2007-fiesta-bowl-boise-state-oklahoma-statue-of-liberty",

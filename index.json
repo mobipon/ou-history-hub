@@ -1,6 +1,26 @@
 {
- "count": 266,
+ "count": 267,
  "posts": [
+  {
+   "slug": "oklahoma-top-single-season-rushing-totals-peterson-sims-griffin-pruitt-perine",
+   "category": "records",
+   "title": "Oklahoma's Top Single-Season Rushing Totals, Ranked",
+   "question": "Who has the most rushing yards in a single season in Oklahoma football history?",
+   "answer": "Adrian Peterson holds the Oklahoma single-season rushing record with 1,925 yards as a freshman in 2004. Billy Sims (1,896 in 1978), Quentin Griffin (1,884 in 2002), Greg Pruitt (1,760 in 1971) and Samaje Perine (1,713 in 2014) complete the top five.",
+   "summary": "Adrian Peterson's 1,925 yards in 2004 top Oklahoma's single-season rushing list, ahead of Billy Sims, Quentin Griffin, Greg Pruitt and Samaje Perine.",
+   "year": 2004,
+   "people": [
+    "Adrian Peterson",
+    "Billy Sims",
+    "Quentin Griffin",
+    "Greg Pruitt",
+    "Samaje Perine",
+    "Steve Owens"
+   ],
+   "publish_at": "2026-12-13T13:11:00-06:00",
+   "updated_at": "2026-12-13T13:11:00-06:00",
+   "hash": "913ad6f8b347790a"
+  },
   {
    "slug": "quinton-carter-2010-consensus-all-american-oklahoma-safety-151st",
    "category": "legends",
@@ -329,10 +349,10 @@
   {
    "slug": "oklahoma-10-sacks-auburn-2025-single-game-school-record",
    "category": "records",
-   "title": "Oklahoma's 10 Sacks vs. Auburn: A Single-Game School Record",
+   "title": "Oklahoma's 9 Sacks vs. Auburn Tie a Single-Game School Record",
    "question": "How many sacks did Oklahoma get against Auburn in 2025, and is it a school record?",
-   "answer": "Oklahoma sacked Auburn quarterback Jackson Arnold 10 times in a 24-17 win in Norman on Sept. 20, 2025, a single-game school record. The tenth sack was a safety by R Mason Thomas.",
-   "summary": "Oklahoma sacked Auburn 10 times on Sept. 20, 2025, a school record, in a 24-17 SEC win. Here is how the Sooner defense broke its old mark of nine.",
+   "answer": "Oklahoma sacked Auburn quarterback Jackson Arnold nine times in a 24-17 win in Norman on Sept. 20, 2025, tying its single-game school record. Early reports said 10, but a post-game stat correction removed one sack.",
+   "summary": "Oklahoma's defense recorded nine sacks against Auburn on Sept. 20, 2025, tying a school record after a stat correction lowered the early count of 10.",
    "year": 2025,
    "people": [
     "R Mason Thomas",
@@ -341,8 +361,8 @@
     "John Mateer"
    ],
    "publish_at": "2026-12-09T13:11:00-06:00",
-   "updated_at": "2026-12-09T13:11:00-06:00",
-   "hash": "224b5c314ecf43dd"
+   "updated_at": "2026-12-13T13:11:00-06:00",
+   "hash": "59b406a85060e07b"
   },
   {
    "slug": "reggie-kinlaw-oklahoma-nose-guard-1977-1978-all-american-raiders-super-bowls",

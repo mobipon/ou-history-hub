@@ -1,0 +1,36 @@
+{
+  "slug": "oklahoma-top-single-season-rushing-totals-peterson-sims-griffin-pruitt-perine",
+  "category": "records",
+  "title": "Oklahoma's Top Single-Season Rushing Totals, Ranked",
+  "question": "Who has the most rushing yards in a single season in Oklahoma football history?",
+  "answer": "Adrian Peterson holds the Oklahoma single-season rushing record with 1,925 yards as a freshman in 2004. Billy Sims (1,896 in 1978), Quentin Griffin (1,884 in 2002), Greg Pruitt (1,760 in 1971) and Samaje Perine (1,713 in 2014) complete the top five.",
+  "summary": "Adrian Peterson's 1,925 yards in 2004 top Oklahoma's single-season rushing list, ahead of Billy Sims, Quentin Griffin, Greg Pruitt and Samaje Perine.",
+  "body": [
+    "Oklahoma has a long line of famous running backs, and the single-season rushing list reads like a roll call of them. Using the program's official record book and the SoonerStats record tables, the top five seasons are all above 1,700 yards.",
+    "At the top is Adrian Peterson, who ran for 1,925 yards on 339 carries in 2004 as a true freshman. Billy Sims is next with 1,896 yards on just 256 carries in 1978, the season he won the Heisman Trophy, a pace of 7.41 yards per attempt. Quentin Griffin ran for 1,884 yards in 2002, and Greg Pruitt gained 1,760 in 1971 on only 196 carries, an average of 8.98 yards each.",
+    "Samaje Perine rounds out the top five. His 1,713 yards in 2014 came as a freshman, which means two of the five biggest rushing years in Sooner history belong to first-year players. Sims also owns the sixth spot with 1,670 yards in 1979, and Steve Owens holds seventh and eighth with 1,649 yards in 1968 and 1,523 in 1969.",
+    "The carry counts tell a story about eras. Owens handled 393 carries in 1968, the most of any Sooner in a season, while Pruitt and Sims reached their totals on far fewer touches. Whichever way fans measure greatness, volume or efficiency, this list is a good place to argue it."
+  ],
+  "people": [
+    "Adrian Peterson",
+    "Billy Sims",
+    "Quentin Griffin",
+    "Greg Pruitt",
+    "Samaje Perine",
+    "Steve Owens"
+  ],
+  "year": 2004,
+  "sources": [
+    {
+      "title": "OU Football Rushing - Season (SoonerStats)",
+      "url": "https://soonerstats.com/football/recordbook/player/rushing-season.cfm",
+      "supports": "top ten single-season rushing totals with years and carries"
+    },
+    {
+      "title": "Oklahoma Football Stats Supplement (Sooner Sports, 2019 records PDF)",
+      "url": "https://soonersports.com/documents/download/2019/9/6/Records_Supplement_0906.pdf",
+      "supports": "rushing yards season top six, class years, carries, yards per carry, rushing attempts season record"
+    }
+  ],
+  "publish_at": "2026-12-13T13:11:00-06:00"
+}

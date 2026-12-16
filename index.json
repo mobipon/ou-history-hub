@@ -1,6 +1,21 @@
 {
- "count": 278,
+ "count": 279,
  "posts": [
+  {
+   "slug": "1958-orange-bowl-oklahoma-48-duke-21-fourth-quarter-rally",
+   "category": "moments",
+   "title": "1958 Orange Bowl: Oklahoma 48, Duke 21 After a Late Surge",
+   "question": "What was the score of Oklahoma's 1958 Orange Bowl game against Duke?",
+   "answer": "Oklahoma beat Duke 48-21 in the Orange Bowl on January 1, 1958. The fourth-ranked Sooners led only 21-14 after three quarters, then scored 27 points in the fourth.",
+   "summary": "On Jan. 1, 1958, No. 4 Oklahoma beat Duke 48-21 in the Orange Bowl, scoring 27 fourth-quarter points to close out Bud Wilkinson's 10-1 season after the streak ended.",
+   "year": 1958,
+   "people": [
+    "Bud Wilkinson"
+   ],
+   "publish_at": "2026-12-15T19:14:00-06:00",
+   "updated_at": "2026-12-15T19:14:00-06:00",
+   "hash": "514e1cc311137d26"
+  },
   {
    "slug": "gabe-ikard-oklahoma-center-2010-2013-sideline-reporter-podcast",
    "category": "after-football",

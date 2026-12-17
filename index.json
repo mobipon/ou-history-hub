@@ -1,6 +1,25 @@
 {
- "count": 284,
+ "count": 285,
  "posts": [
+  {
+   "slug": "oklahoma-17-nebraska-7-1984-goal-line-stand-lincoln",
+   "category": "moments",
+   "title": "Oklahoma 17, No. 1 Nebraska 7: The 1984 Goal-Line Stand",
+   "question": "How did Oklahoma beat No. 1 Nebraska in Lincoln in 1984?",
+   "answer": "On November 17, 1984, No. 6 Oklahoma beat top-ranked Nebraska 17-7 in Lincoln. The Sooners turned away the Huskers on third and fourth down from the 1-yard line in the fourth quarter, then Danny Bradley scored on a 29-yard run with 56 seconds left.",
+   "summary": "On November 17, 1984, No. 6 Oklahoma stopped No. 1 Nebraska at the 1-yard line and won 17-7 in Lincoln, ending the Huskers' 27-game Big Eight win streak.",
+   "year": 1984,
+   "people": [
+    "Barry Switzer",
+    "Danny Bradley",
+    "Brian Bosworth",
+    "Brian Hall",
+    "Tim Lashar"
+   ],
+   "publish_at": "2026-12-17T07:25:00-06:00",
+   "updated_at": "2026-12-17T07:25:00-06:00",
+   "hash": "0fc21f98d2c8afaf"
+  },
   {
    "slug": "adrian-peterson-oklahoma-2004-2006-vikings-2012-2097-yards-mvp",
    "category": "after-football",
@@ -3051,8 +3070,8 @@
     "Brent Venables"
    ],
    "publish_at": "2026-11-12T17:30:43-06:00",
-   "updated_at": "2026-11-12T17:30:43-06:00",
-   "hash": "24c04259dce95750"
+   "updated_at": "2026-12-17T07:30:00-06:00",
+   "hash": "da2250b455c9ac0a"
   },
   {
    "slug": "day-the-pride-won-1983-bedlam-boomer-sooner-band",

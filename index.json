@@ -1,6 +1,22 @@
 {
- "count": 291,
+ "count": 292,
  "posts": [
+  {
+   "slug": "martin-chase-14-sacks-1997-oklahoma-single-season-record-tied-cedric-jones",
+   "category": "records",
+   "title": "Martin Chase's 14 Sacks in 1997 Tie OU's Season Record",
+   "question": "Who holds Oklahoma's single-season sack record?",
+   "answer": "Two Sooners share it with 14.0 sacks: defensive lineman Martin Chase as a senior in 1997 and Cedric Jones as a junior in 1994. Chase's came with 91 sack yards to Jones's 85.",
+   "summary": "Martin Chase's 14.0 sacks in 1997 are tied with Cedric Jones's 1994 total for Oklahoma's single-season sack record, with Chase adding 21 tackles for loss.",
+   "year": 1997,
+   "people": [
+    "Martin Chase",
+    "Cedric Jones"
+   ],
+   "publish_at": "2026-12-18T13:20:00-06:00",
+   "updated_at": "2026-12-18T13:20:00-06:00",
+   "hash": "d8ff5dd1ab0b2f8f"
+  },
   {
    "slug": "carl-mcadams-1965-consensus-all-american-oklahoma-linebacker-24-tackles-navy",
    "category": "legends",

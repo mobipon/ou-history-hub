@@ -1,6 +1,21 @@
 {
- "count": 301,
+ "count": 302,
  "posts": [
+  {
+   "slug": "tony-dirienzo-60-yard-field-goal-kansas-1973-oklahoma-longest",
+   "category": "records",
+   "title": "Tony DiRienzo's 60-Yard Field Goal: OU's Longest Ever",
+   "question": "What is the longest field goal in Oklahoma Sooners football history?",
+   "answer": "Tony DiRienzo's 60-yard field goal against Kansas on Nov. 17, 1973, is the longest in Oklahoma history. Oklahoma won that game 48-20 in Norman.",
+   "summary": "Tony DiRienzo kicked Oklahoma's longest field goal, a 60-yarder against Kansas in 1973, and the Sooner record list still ranks it first.",
+   "year": 1973,
+   "people": [
+    "Tony DiRienzo"
+   ],
+   "publish_at": "2026-12-20T13:15:00-06:00",
+   "updated_at": "2026-12-20T13:15:00-06:00",
+   "hash": "6d28c57fe4c695fe"
+  },
   {
    "slug": "mark-hutson-1987-unanimous-all-american-oklahoma-guard",
    "category": "legends",

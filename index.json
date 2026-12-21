@@ -1,6 +1,23 @@
 {
- "count": 303,
+ "count": 304,
  "posts": [
+  {
+   "slug": "cale-mary-1990-oklahoma-state-gundy-adrian-cooper-hail-mary",
+   "category": "moments",
+   "title": "The 'Cale Mary': Gundy's 1990 Hail Mary at Oklahoma State",
+   "question": "What was the 'Cale Mary' in Oklahoma's 1990 win at Oklahoma State?",
+   "answer": "It was freshman quarterback Cale Gundy's last-second pass to tight end Adrian Cooper that produced a touchdown as the first half ended on October 6, 1990. Oklahoma went on to win in Stillwater, 31-17.",
+   "summary": "How freshman Cale Gundy's halftime Hail Mary to Adrian Cooper became the 'Cale Mary' and sparked Oklahoma's 31-17 win at Oklahoma State in 1990.",
+   "year": 1990,
+   "people": [
+    "Cale Gundy",
+    "Adrian Cooper",
+    "Gary Gibbs"
+   ],
+   "publish_at": "2026-12-20T19:20:00-06:00",
+   "updated_at": "2026-12-20T19:20:00-06:00",
+   "hash": "4362c68f45c1fad5"
+  },
   {
    "slug": "kurt-burris-oklahoma-center-1951-1954-grey-cup-edmonton-montana-oilman",
    "category": "after-football",

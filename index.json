@@ -1,6 +1,22 @@
 {
- "count": 320,
+ "count": 321,
  "posts": [
+  {
+   "slug": "mike-vaughan-1976-consensus-all-american-oklahoma-tackle",
+   "category": "legends",
+   "title": "Mike Vaughan: OU's 1976 Consensus All-American Tackle",
+   "question": "Which Oklahoma offensive tackle was a consensus All-American in 1976?",
+   "answer": "Mike Vaughan, a tackle from Ada, Oklahoma, was a consensus first-team All-American after the 1976 season. He played for the Sooners from 1973 to 1976, a stretch that included national titles in 1974 and 1975.",
+   "summary": "Ada's Mike Vaughan anchored Barry Switzer's line and was a 1976 consensus All-American tackle before the New York Giants picked him in the 1977 draft.",
+   "year": 1976,
+   "people": [
+    "Mike Vaughan",
+    "Barry Switzer"
+   ],
+   "publish_at": "2026-12-24T10:15:00-06:00",
+   "updated_at": "2026-12-24T10:15:00-06:00",
+   "hash": "d2d60a4dcaf5e32d"
+  },
   {
    "slug": "1993-john-hancock-bowl-oklahoma-41-texas-tech-10-christmas-eve-gundy",
    "category": "moments",

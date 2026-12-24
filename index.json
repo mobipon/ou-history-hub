@@ -1,6 +1,25 @@
 {
- "count": 319,
+ "count": 320,
  "posts": [
+  {
+   "slug": "1993-john-hancock-bowl-oklahoma-41-texas-tech-10-christmas-eve-gundy",
+   "category": "moments",
+   "title": "Oklahoma's Only Christmas Eve Game: 41-10 Over Texas Tech",
+   "question": "Has Oklahoma ever played a football game on Christmas Eve?",
+   "answer": "Yes, once. On December 24, 1993, Oklahoma beat Texas Tech 41-10 in the John Hancock Bowl in El Paso, and quarterback Cale Gundy was named the game's MVP.",
+   "summary": "Oklahoma has played only one Christmas Eve game: a 41-10 win over Texas Tech in the 1993 John Hancock Bowl, with Cale Gundy throwing three touchdowns.",
+   "year": 1993,
+   "people": [
+    "Cale Gundy",
+    "Gary Gibbs",
+    "Rickey Brady",
+    "Jerald Moore",
+    "Scott Blanton"
+   ],
+   "publish_at": "2026-12-24T07:12:00-06:00",
+   "updated_at": "2026-12-24T07:12:00-06:00",
+   "hash": "8753baa6c26a91a6"
+  },
   {
    "slug": "1987-orange-bowl-oklahoma-42-arkansas-8-tillman-holieway",
    "category": "moments",

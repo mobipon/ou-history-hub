@@ -1,0 +1,21 @@
+{
+  "slug": "1981-sun-bowl-oklahoma-40-houston-14-december-26-el-paso-shepard-mvp",
+  "category": "moments",
+  "title": "Oklahoma Beats Houston 40-14 in the 1981 Sun Bowl",
+  "question": "What happened when Oklahoma played Houston in the 1981 Sun Bowl on December 26?",
+  "answer": "On December 26, 1981, Oklahoma beat Houston 40-14 in the Sun Bowl in El Paso, Texas. Sooner quarterback Darrell Shepard was named the game's most valuable player.",
+  "summary": "On December 26, 1981, Barry Switzer's Sooners beat Houston 40-14 in the Sun Bowl at El Paso, with Darrell Shepard named MVP in the first meeting between the schools.",
+  "body": [
+    "Most years the Sooners are not playing on December 26, but in 1981 they were. Oklahoma went to El Paso for the Sun Bowl that day, a trip that followed a season in which the team finished the regular schedule at 6-4-1 and was not playing for a national title. Houston arrived at 7-3-1 out of the Southwest Conference.",
+    "It was the first time the two schools had ever met on a football field. Barry Switzer's team opened the scoring in the first quarter when quarterback Darrell Shepard ran 34 yards for a touchdown. Houston answered with a short touchdown plunge, and the game was tied 7-7 at halftime.",
+    "The second half belonged to Oklahoma. Michael Keeling kicked a 32-yard field goal in the third quarter to put the Sooners back in front, then added a 49-yarder in the fourth. Shepard scored again on a 1-yard run, and Fred Sims broke loose for a 30-yard touchdown as the lead grew. Oklahoma closed with a final tally of 40-14.",
+    "Shepard, who ran the offense with his legs, was named the game's most valuable player. Published game accounts differ on his exact rushing total, so we are leaving the yardage out rather than guessing. The result itself, the score and the date are consistent across the sources below."
+  ],
+  "people": ["Darrell Shepard", "Barry Switzer", "Michael Keeling", "Fred Sims"],
+  "year": 1981,
+  "sources": [
+    {"title": "Oklahoma 40, Houston 14 recap - SoonerStats", "url": "https://www.soonerstats.com/football/games/recap.cfm?gameid=810", "supports": "date, score, location, scoring plays, Shepard MVP, team records"},
+    {"title": "1981 Sun Bowl - Wikipedia", "url": "https://en.wikipedia.org/wiki/1981_Sun_Bowl", "supports": "date, score, first meeting, coaches, field goals, Shepard MVP"}
+  ],
+  "publish_at": "2026-12-26T07:20:00-06:00"
+}

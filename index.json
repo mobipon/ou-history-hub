@@ -1,6 +1,23 @@
 {
- "count": 335,
+ "count": 336,
  "posts": [
+  {
+   "slug": "1991-gator-bowl-oklahoma-48-virginia-14-cale-gundy-mvp-jacksonville",
+   "category": "moments",
+   "title": "1991 Gator Bowl: Oklahoma 48, Virginia 14 on Dec. 29",
+   "question": "What was the score of the 1991 Gator Bowl between Oklahoma and Virginia?",
+   "answer": "Oklahoma beat Virginia 48-14 in the Gator Bowl on December 29, 1991, in Jacksonville, Florida. Quarterback Cale Gundy was named the game's most valuable player for the Sooners.",
+   "summary": "Oklahoma routed Virginia 48-14 in the Dec. 29, 1991 Gator Bowl in Jacksonville, with Cale Gundy MVP and Mike Gaddis scoring three touchdowns.",
+   "year": 1991,
+   "people": [
+    "Cale Gundy",
+    "Mike Gaddis",
+    "Gary Gibbs"
+   ],
+   "publish_at": "2026-12-27T13:20:00-06:00",
+   "updated_at": "2026-12-27T13:20:00-06:00",
+   "hash": "a63335eb759a6817"
+  },
   {
    "slug": "bob-harrison-1958-consensus-all-american-oklahoma-center-upi-lineman-of-the-year",
    "category": "legends",

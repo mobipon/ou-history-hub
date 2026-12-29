@@ -1,6 +1,22 @@
 {
- "count": 344,
+ "count": 345,
  "posts": [
+  {
+   "slug": "oklahoma-back-to-back-heisman-quarterbacks-mayfield-murray",
+   "category": "records",
+   "title": "Oklahoma's Back-to-Back Heisman Quarterbacks: Mayfield and Murray",
+   "question": "Which school had back-to-back Heisman Trophy winners at quarterback?",
+   "answer": "Oklahoma. Baker Mayfield won the 2017 Heisman Trophy and Kyler Murray won it in 2018, making the Sooners the first school with quarterbacks winning in consecutive seasons. Murray's win was the seventh Heisman for Oklahoma.",
+   "summary": "Baker Mayfield (2017) and Kyler Murray (2018) gave Oklahoma the first back-to-back Heisman-winning quarterbacks, and the Sooners' seventh Heisman overall.",
+   "year": 2018,
+   "people": [
+    "Baker Mayfield",
+    "Kyler Murray"
+   ],
+   "publish_at": "2026-12-29T13:15:00-06:00",
+   "updated_at": "2026-12-29T13:15:00-06:00",
+   "hash": "052e9f742a204f29"
+  },
   {
    "slug": "tony-jefferson-oklahoma-safety-2010-2012-big-12-freshman-year-undrafted-cardinals",
    "category": "legends",

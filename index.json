@@ -1,6 +1,25 @@
 {
- "count": 345,
+ "count": 346,
  "posts": [
+  {
+   "slug": "1994-copper-bowl-byu-31-oklahoma-6-gary-gibbs-final-game-tucson",
+   "category": "moments",
+   "title": "1994 Copper Bowl: BYU 31, Oklahoma 6 in Gibbs' Finale",
+   "question": "What happened when Oklahoma played BYU in the 1994 Copper Bowl on December 29?",
+   "answer": "BYU beat Oklahoma 31-6 in the Copper Bowl at Arizona Stadium in Tucson on December 29, 1994. It was Gary Gibbs' last game as Sooners head coach, and John Walsh threw for 454 yards and four touchdowns.",
+   "summary": "On December 29, 1994, John Walsh threw for 454 yards as BYU beat Oklahoma 31-6 in the Copper Bowl, the final game of Gary Gibbs' six-year OU tenure.",
+   "year": 1994,
+   "people": [
+    "Gary Gibbs",
+    "John Walsh",
+    "Terence Brown",
+    "Garrick McGee",
+    "Howard Schnellenberger"
+   ],
+   "publish_at": "2026-12-29T16:30:00-06:00",
+   "updated_at": "2026-12-29T16:30:00-06:00",
+   "hash": "b00ee54ed0a4ca5f"
+  },
   {
    "slug": "oklahoma-back-to-back-heisman-quarterbacks-mayfield-murray",
    "category": "records",

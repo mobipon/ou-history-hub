@@ -1,6 +1,26 @@
 {
- "count": 346,
+ "count": 347,
  "posts": [
+  {
+   "slug": "2009-sun-bowl-oklahoma-31-stanford-27-broyles-record",
+   "category": "moments",
+   "title": "2009 Sun Bowl: Oklahoma 31, Stanford 27 on Dec. 31",
+   "question": "What happened in the 2009 Sun Bowl between Oklahoma and Stanford?",
+   "answer": "Oklahoma beat Stanford 31-27 in the Sun Bowl on December 31, 2009, in El Paso, Texas. Receiver Ryan Broyles caught three touchdown passes from Landry Jones and was named the game's most valuable player.",
+   "summary": "Ryan Broyles caught 13 passes and three touchdowns as Oklahoma beat Stanford 31-27 in the Dec. 31, 2009 Sun Bowl in El Paso, a bowl-record crowd.",
+   "year": 2009,
+   "people": [
+    "Ryan Broyles",
+    "Landry Jones",
+    "Toby Gerhart",
+    "DeMarco Murray",
+    "Bob Stoops",
+    "Jim Harbaugh"
+   ],
+   "publish_at": "2026-12-29T19:15:00-06:00",
+   "updated_at": "2026-12-29T19:15:00-06:00",
+   "hash": "a13c21dbfdb2af99"
+  },
   {
    "slug": "1994-copper-bowl-byu-31-oklahoma-6-gary-gibbs-final-game-tucson",
    "category": "moments",

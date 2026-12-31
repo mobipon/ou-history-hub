@@ -1,6 +1,25 @@
 {
- "count": 351,
+ "count": 352,
  "posts": [
+  {
+   "slug": "1970-astro-bluebonnet-bowl-oklahoma-24-alabama-24-pruitt-derr-tie-houston",
+   "category": "moments",
+   "title": "1970 Astro-Bluebonnet Bowl: Oklahoma 24, Alabama 24",
+   "question": "What happened when Oklahoma played Alabama in the 1970 Bluebonnet Bowl?",
+   "answer": "Oklahoma and Alabama tied 24-24 in the Astro-Bluebonnet Bowl on December 31, 1970, at the Houston Astrodome. Bruce Derr's 42-yard field goal late in the fourth quarter tied it after Greg Pruitt had scored twice for the Sooners.",
+   "summary": "On Dec. 31, 1970, Chuck Fairbanks's Sooners and Bear Bryant's Alabama played to a 24-24 tie in the Houston Astrodome, with Bruce Derr kicking the equalizer.",
+   "year": 1970,
+   "people": [
+    "Greg Pruitt",
+    "Bruce Derr",
+    "Chuck Fairbanks",
+    "Bear Bryant",
+    "Johnny Musso"
+   ],
+   "publish_at": "2026-12-30T19:20:00-06:00",
+   "updated_at": "2026-12-30T19:20:00-06:00",
+   "hash": "8602f0393e117384"
+  },
   {
    "slug": "leon-cross-oklahoma-lineman-1957-1962-all-american-associate-athletic-director",
    "category": "after-football",

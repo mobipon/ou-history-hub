@@ -1,6 +1,22 @@
 {
- "count": 354,
+ "count": 355,
  "posts": [
+  {
+   "slug": "oklahoma-138-point-season-scoring-record-seibert-owens-sims",
+   "category": "records",
+   "title": "Oklahoma's 138-Point Season: A Three-Way Scoring Tie",
+   "question": "What is Oklahoma's single-season scoring record in football?",
+   "answer": "Three Sooners share it with 138 points: kicker Austin Seibert in 2018, and running backs Billy Sims in 1979 and Steve Owens in 1969. Seibert got there on 17 field goals and 87 extra points; the backs each scored 23 touchdowns.",
+   "summary": "Oklahoma's single-season scoring record is 138 points, shared by kicker Austin Seibert (2018) and running backs Steve Owens (1969) and Billy Sims (1979).",
+   "year": 2018,
+   "people": [
+    "Austin Seibert",
+    "Steve Owens"
+   ],
+   "publish_at": "2026-12-31T13:11:58-06:00",
+   "updated_at": "2026-12-31T13:11:58-06:00",
+   "hash": "a1bd7e4a519b9f4e"
+  },
   {
    "slug": "frank-alexander-oklahoma-2011-big-12-co-defensive-player-of-the-year",
    "category": "legends",

@@ -1,0 +1,24 @@
+{
+  "slug": "1968-astro-bluebonnet-bowl-smu-28-oklahoma-27-new-years-eve-astrodome",
+  "category": "moments",
+  "title": "1968 Astro-Bluebonnet Bowl: SMU 28, Oklahoma 27",
+  "question": "What happened when Oklahoma played SMU in the 1968 Bluebonnet Bowl?",
+  "answer": "SMU beat Oklahoma 28-27 in the Astro-Bluebonnet Bowl on December 31, 1968, in the Houston Astrodome. The Sooners led 14-6 going into the fourth quarter, and SMU scored 22 points in the final period to win.",
+  "summary": "On Dec. 31, 1968, Chuck Fairbanks's Sooners led SMU 14-6 after three quarters in the Astrodome, then lost 28-27 after a wild fourth quarter.",
+  "body": [
+    "Oklahoma ended its 1968 season on New Year's Eve in the Houston Astrodome against SMU in the Astro-Bluebonnet Bowl. Chuck Fairbanks's Sooners, ranked 10th, were 7-3 after sharing the Big Eight title with Kansas. Hayden Fry's 20th-ranked Mustangs were also 7-3, and ABC carried the game.",
+    "Oklahoma started well. Quarterback Bob Warmack ran eight yards for a first-quarter touchdown, and the Sooners held a 7-0 edge until the third quarter. Warmack was hurt in the second quarter, and backup Mickey Ripley took over. SMU cut the gap to 7-6 early in the second half, and then running back Steve Owens threw a touchdown pass to Johnny Barr to make it 14-6 entering the final period.",
+    "The fourth quarter was a shootout. SMU quarterback Chuck Hixson found Jerry LeVias for a touchdown and a conversion pass tied it, and Mike Richardson's second short touchdown run put SMU ahead 21-14. Ripley answered with a touchdown pass to Bo Denton to tie it at 21. Hixson then threw a touchdown pass to Ken Fleming for a 28-21 Mustangs lead.",
+    "Ripley hit Barr for one more touchdown with 1:16 left, pulling Oklahoma within 28-27. The Sooners went for two and the win, but the try was stopped short.",
+    "Owens carried 36 times for 113 yards, and Barr caught eight passes for 138 yards and two touchdowns. Oklahoma outgained SMU 470 yards to 353 but lost the game by a single point and finished 7-4."
+  ],
+  "people": ["Steve Owens", "Johnny Barr", "Bob Warmack", "Mickey Ripley", "Chuck Fairbanks", "Chuck Hixson", "Hayden Fry"],
+  "year": 1968,
+  "sources": [
+    {"title": "1968 Oklahoma vs. SMU box score - SoonerStats", "url": "https://soonerstats.com/football/games/box-score.cfm?gameid=658", "supports": "Date, site, final score, quarter scoring, rankings and records, Owens and Barr stats, yardage"},
+    {"title": "1968 Astro-Bluebonnet Bowl - Wikipedia", "url": "https://en.wikipedia.org/wiki/1968_Astro-Bluebonnet_Bowl", "supports": "Scoring sequence, Warmack injury, Ripley's late touchdown and failed two-point try"},
+    {"title": "1968 Astro-Bluebonnet Bowl: SMU 28, Oklahoma 27 - SMU Athletics", "url": "https://smumustangs.com/news/2009/12/23/1968_ASTRO_BLUEBONNET_BOWL_SMU_28_OKLAHOMA_27.aspx", "supports": "Final score"},
+    {"title": "1968 Oklahoma Sooners football team - Wikipedia", "url": "https://en.wikipedia.org/wiki/1968_Oklahoma_Sooners_football_team", "supports": "7-4 final record, shared Big Eight title with Kansas"}
+  ],
+  "publish_at": "2026-12-31T07:10:00-06:00"
+}

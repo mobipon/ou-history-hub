@@ -1,6 +1,27 @@
 {
- "count": 352,
+ "count": 353,
  "posts": [
+  {
+   "slug": "1968-astro-bluebonnet-bowl-smu-28-oklahoma-27-new-years-eve-astrodome",
+   "category": "moments",
+   "title": "1968 Astro-Bluebonnet Bowl: SMU 28, Oklahoma 27",
+   "question": "What happened when Oklahoma played SMU in the 1968 Bluebonnet Bowl?",
+   "answer": "SMU beat Oklahoma 28-27 in the Astro-Bluebonnet Bowl on December 31, 1968, in the Houston Astrodome. The Sooners led 14-6 going into the fourth quarter, and SMU scored 22 points in the final period to win.",
+   "summary": "On Dec. 31, 1968, Chuck Fairbanks's Sooners led SMU 14-6 after three quarters in the Astrodome, then lost 28-27 after a wild fourth quarter.",
+   "year": 1968,
+   "people": [
+    "Steve Owens",
+    "Johnny Barr",
+    "Bob Warmack",
+    "Mickey Ripley",
+    "Chuck Fairbanks",
+    "Chuck Hixson",
+    "Hayden Fry"
+   ],
+   "publish_at": "2026-12-31T07:10:00-06:00",
+   "updated_at": "2026-12-31T07:10:00-06:00",
+   "hash": "f2381decbaded51c"
+  },
   {
    "slug": "1970-astro-bluebonnet-bowl-oklahoma-24-alabama-24-pruitt-derr-tie-houston",
    "category": "moments",

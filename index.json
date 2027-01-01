@@ -1,6 +1,22 @@
 {
- "count": 360,
+ "count": 361,
  "posts": [
+  {
+   "slug": "jerry-pettibone-oklahoma-halfback-northern-illinois-head-coach-hall-of-fame",
+   "category": "after-football",
+   "title": "Jerry Pettibone: OU Halfback Turned NIU Head Coach",
+   "question": "Which former Oklahoma halfback became head coach at Northern Illinois and Oregon State?",
+   "answer": "Jerry Pettibone, a halfback for Bud Wilkinson's Sooners around 1958-61, coached at Oklahoma for 12 years before leading Northern Illinois (1985-90) and then Oregon State (1991-96). NIU inducted him into its athletics hall of fame in 2019.",
+   "summary": "Jerry Pettibone played halfback for Bud Wilkinson's Sooners, coached at OU, then led Northern Illinois and Oregon State and later headed Sooners Helping Sooners.",
+   "year": 1985,
+   "people": [
+    "Jerry Pettibone",
+    "Bud Wilkinson"
+   ],
+   "publish_at": "2027-01-01T16:25:00-06:00",
+   "updated_at": "2027-01-01T16:25:00-06:00",
+   "hash": "bdaff1c76210fd00"
+  },
   {
    "slug": "steve-owens-billy-sims-23-rushing-touchdowns-oklahoma-single-season-record",
    "category": "records",
